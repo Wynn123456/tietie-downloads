@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>便利贴 · 安装、隐私、授权、退款与字体说明</title>
+  <style>
+    :root { color-scheme: light; --ink: #26231e; --muted: #6d685e; --line: #e6e1d7; --bg: #fbfaf6; --accent: #8a5b45; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.75 -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 40px 24px 80px; }
+    header { border-bottom: 1px solid var(--line); padding-bottom: 22px; margin-bottom: 28px; }
+    h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: .02em; }
+    .sub { color: var(--muted); font-size: 14px; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px 18px; margin: 18px 0 34px; }
+    nav a { color: var(--accent); text-decoration: none; font-size: 14px; border-bottom: 1px solid transparent; }
+    nav a:hover { border-bottom-color: currentColor; }
+    section { margin: 0 0 44px; scroll-margin-top: 20px; }
+    h2 { font-size: 21px; margin: 0 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+    h3 { font-size: 16px; margin: 22px 0 8px; }
+    p, li { color: #3d3931; }
+    ul { padding-left: 22px; }
+    li { margin: 5px 0; }
+    code { background: #f0ece3; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { border-bottom: 1px solid var(--line); padding: 9px 8px; text-align: left; vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    .note { background: #f4efe5; border-left: 3px solid var(--accent); padding: 12px 16px; border-radius: 0 6px 6px 0; font-size: 14px; color: #524c42; }
+    footer { margin-top: 50px; border-top: 1px solid var(--line); padding-top: 18px; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>便利贴 · 购买前须知</h1>
+      <div class="sub">安装、隐私、授权、退款与字体说明 · 版本 0.1.0</div>
+    </header>
+
+    <nav>
+      <a href="#install">安装说明</a>
+      <a href="#privacy">隐私说明</a>
+      <a href="#terms">授权条款</a>
+      <a href="#refund">退款规则</a>
+      <a href="#fonts">字体与第三方组件</a>
+    </nav>
+
+    <section id="install">
+      <h2>一、安装说明</h2>
+      <h3>macOS</h3>
+      <ol>
+        <li>解压下载的 ZIP。</li>
+        <li>将「便利贴.app」拖入「应用程序」文件夹。</li>
+        <li>首次打开时，如果系统阻止运行，请右键应用并选择「打开」。</li>
+        <li>如果仍被阻止，请前往「系统设置 → 隐私与安全性」，点击「仍要打开」。</li>
+      </ol>
+      <p>当前版本未购买 Apple Developer 签名。应用功能正常，但首次打开会显示系统安全提示。</p>
+      <p>项目文件和自动备份保存在系统应用数据目录：<code>~/Library/Application Support/com.wynn.tietie</code></p>
+
+      <h3>Windows</h3>
+      <ol>
+        <li>运行下载的安装程序。</li>
+        <li>如果出现 Windows SmartScreen，请点击「更多信息」，再点击「仍要运行」。</li>
+        <li>完成安装后打开「便利贴」。</li>
+      </ol>
+      <p>Windows 安装包由 GitHub Actions 构建，未购买商业代码签名。</p>
+
+      <h3>激活</h3>
+      <ol>
+        <li>打开应用，点击顶部「授权」。</li>
+        <li>复制设备码并发送给卖家。</li>
+        <li>收到 <code>.license</code> 文件后，点击「导入许可证文件」。</li>
+        <li>激活成功后页面不再受 3 页限制，并可使用 PDF 导出。</li>
+      </ol>
+
+      <h3>备份</h3>
+      <ul>
+        <li>应用自动把当前项目保存到系统应用数据目录。</li>
+        <li>点击顶部「备份」可查看最近 20 份自动备份并恢复。</li>
+        <li>也可以通过「导出」生成 JSON 项目文件。</li>
+      </ul>
+    </section>
+
+    <section id="privacy">
+      <h2>二、隐私说明</h2>
+      <p>便利贴桌面版默认离线运行。</p>
+      <ul>
+        <li>不要求手机号注册。</li>
+        <li>不收集笔记内容。</li>
+        <li>不向服务器上传项目文件。</li>
+        <li>项目数据和自动备份保存在用户设备的系统应用数据目录。</li>
+        <li>许可证文件只包含设备码、版本、签发时间和更新截止日期。</li>
+        <li>字体可能通过开源字体 CDN 加载；无法联网时使用系统字体回退。</li>
+        <li>购买和订单信息由第三方销售平台按其隐私政策处理。</li>
+      </ul>
+    </section>
+
+    <section id="terms">
+      <h2>三、授权条款</h2>
+      <ol>
+        <li>本产品为一次性买断授权，当前版本永久使用。</li>
+        <li>免费更新期限为激活日起 12 个月，具体日期以许可证文件为准。</li>
+        <li>一份许可证只能绑定许可证中记录的设备码。</li>
+        <li>更换电脑需要联系卖家重新签发，原设备授权视为转移。</li>
+        <li>禁止转售、出租、公开传播许可证或绕过授权验证。</li>
+        <li>用户对自己的本地项目文件负责，建议定期使用「备份」功能。</li>
+        <li>未签名安装包由用户主动确认运行，卖家应在购买前明确告知。</li>
+        <li>本产品不包含云同步、手机号登录或多人协作服务。</li>
+      </ol>
+    </section>
+
+    <section id="refund">
+      <h2>四、退款规则</h2>
+      <div class="note"><strong>订单一旦发货，不再退款。</strong>发货指卖家已生成对应设备码的 .license 许可证文件，或已把安装包链接/许可证发送给买家。</div>
+      <h3>发货前</h3>
+      <ul>
+        <li>尚未提供设备码、卖家尚未签发许可证的订单，可随时取消并全额退款。</li>
+        <li>因卖家原因无法发货的，卖家主动取消订单并退款。</li>
+      </ul>
+      <h3>发货后不退款</h3>
+      <ul>
+        <li>个人喜好、买错平台、重复购买。</li>
+        <li>安装或激活遇到问题——卖家提供免费协助，但不退款。</li>
+        <li>丢失许可证或项目文件——卖家可免费补发同一订单许可证，但不退款。</li>
+        <li>未签名安装包触发的系统安全提示，购买前已明确告知。</li>
+        <li>设备更换导致原许可证失效——免费重签一次，但不退款。</li>
+      </ul>
+      <h3>发货前请确认</h3>
+      <ul>
+        <li>已了解安装包未购买商业签名，系统可能提示安全警告。</li>
+        <li>已了解一份许可证只绑定一台设备，换机需联系卖家重签。</li>
+        <li>已了解这是本地离线软件，不包含云同步或账号登录。</li>
+      </ul>
+      <p>一旦提供设备码，即视为确认上述事项并同意发货后不退款。未发货订单的取消申请通过原购买平台订单客服入口提交，卖家 2 个工作日内答复。</p>
+    </section>
+
+    <section id="fonts">
+      <h2>五、字体与第三方组件</h2>
+      <p>应用通过 jsDelivr CDN 按需加载以下开源字体。离线时使用系统字体回退；导出图片或 PDF 时使用当前设备实际可用的字体。</p>
+      <table>
+        <thead><tr><th>字体</th><th>用途</th><th>许可证</th></tr></thead>
+        <tbody>
+          <tr><td>Noto Sans SC</td><td>界面与正文（无衬线）</td><td>SIL Open Font License 1.1</td></tr>
+          <tr><td>Noto Serif SC</td><td>正文（宋体风格）</td><td>SIL Open Font License 1.1</td></tr>
+          <tr><td>Ma Shan Zheng（马善政）</td><td>手写字体</td><td>SIL Open Font License 1.1</td></tr>
+          <tr><td>ZCOOL KuaiLe（站酷快乐体）</td><td>装饰字体</td><td>SIL Open Font License 1.1</td></tr>
+        </tbody>
+      </table>
+      <p>字体版权归各自作者所有，应用不修改字体文件，不将字体作为独立商品销售。详细来源与链接见 <code>FONTS.md</code>。</p>
+      <p>除字体 CDN 外，笔记内容、项目文件、设备码和许可证均不会上传到任何服务器。商品介绍页不使用统计或追踪脚本。</p>
+    </section>
+
+    <footer>如对安装、激活或退款有疑问，请通过购买平台的订单客服入口联系卖家。</footer>
+  </div>
+</body>
+</html>
